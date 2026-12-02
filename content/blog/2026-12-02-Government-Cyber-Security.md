@@ -2,7 +2,7 @@
 Title: "Canadian Government Attacked"
 Date: "2026-12-02"
 Draft: "False"
-Categories: "AI Safety"
+Category: "AI Safety"
 ---
 
 Canada's Government Reports AI-powered Attacks
