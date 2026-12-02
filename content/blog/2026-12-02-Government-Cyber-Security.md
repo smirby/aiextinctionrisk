@@ -1,7 +1,7 @@
 ---
 Title: "Canadian Government Attacked"
 Date: "2026-12-02"
-Draft: "True"
+Draft: "False"
 Categories: "AI Safety"
 ---
 
