@@ -1,5 +1,5 @@
 ---
-Title: "AI Takeover Risk"
+Title: "AI Safety Law"
 Date: 2026-11-23
 Categories: ["AI Safety"]
 Draft: "False"
