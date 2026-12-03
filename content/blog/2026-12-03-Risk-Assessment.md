@@ -1,5 +1,5 @@
 ---
-Title: "Risk Assessment for AI Systems"
+Title: "Risk Assessments for AI Systems"
 Draft: "False"
 Date: "2026-12-03"
 Category: "AI Safety"
