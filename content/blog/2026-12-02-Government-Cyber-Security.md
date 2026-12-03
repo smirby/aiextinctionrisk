@@ -17,3 +17,7 @@ For some AI industry leaders, the benefits of AI outweigh the risks: ""We have t
 
 The situation is dire and it is spreading across the globe, from [freezers in France](https://www.cbc.ca/news/world/france-iran-cyberattack-accusation-9.7415031) to [pensions and benefits](https://www.reuters.com/business/media-telecom/uk-pensions-department-says-online-platform-key-benefit-service-back-online-2026-12-02/) in Great Britain (where a government minister today suggested that Britons should [open two bank accounts](https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks) to prepare for cyber attacks). Today, Senator Bernie Sanders will call for a "[national emergency](https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency)" because of AI in the United States, Axios reports. Will this be enough to slow the race to the brink of destruction? Probably not.
 
+-----
+
+Bernie Sanders' speech: https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency
+
