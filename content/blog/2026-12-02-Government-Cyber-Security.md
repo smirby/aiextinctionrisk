@@ -21,3 +21,5 @@ The situation is dire and it is spreading across the globe, from [freezers in Fr
 
 Bernie Sanders' speech: https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency
 
+UK Prime Minister's speech: https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai?utm_source=substack&utm_medium=email
+
