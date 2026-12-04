@@ -19,10 +19,15 @@ The second problem is that while we have no idea about the probability (let alon
 
 I don't mean to imply that Boaz is sanguine about the effort this will require. He is clear on that:
 
-> It requires a combination of using AI to improve resilience and human control, technical AI safety to reduce the powers of misaligned AI, and agreements to ensure AI does not grow too fast for us to maintain these invariants. I believe we can navigate all of these “fake graphs”, and chart a path that ends up in both human prosperity and sovereignty. But we cannot count on this happening by default. Ensuring this path will require a combination of technical means, including progress on safety and alignment, regulations, and international cooperation, including on pacing the rate of AI advancement. We have our work cut out for us!
+> It requires a combination of using AI to improve resilience and human control, technical AI safety to reduce the powers of misaligned AI, and agreements to ensure AI does not grow too fast for us to maintain these invariants. I believe we can navigate all of these “fake graphs”, and chart a path that ends up in both human prosperity and sovereignty. But we cannot count on this happening by default. Ensuring this path will require a combination of technical means, including progress on safety and alignment, regulations, and international cooperation, including on pacing the rate of AI advancement. We have our work cut out for us! 
 
 So, savor the moment while you read Boaz' post and treasure the warm feeling it might give you - even if you do wonder how it might come to pass - but don't imagine that it is a plan or a mechanism for survival. It is not.
 
 -----
 
+Barak, Boaz. 2026. “Human Empowerment in a Few Fake Graphs.” *Windows On Theory*, November 23. https://windowsontheory.org/2026/11/23/human-empowerment-in-a-few-fake-graphs/.
+
+Mowshowitz, Zvi. 2026. “Being Against Handoverism.” Substack newsletter. *Don’t Worry About the Vase*, December 4. https://thezvi.substack.com/p/being-against-handoverism.
+
 Russell, Stuart. 2019. *Human Compatible: Artificial Intelligence and the Problem of Control*. Viking.
+
