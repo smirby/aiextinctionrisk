@@ -13,7 +13,7 @@ Barak's idea is that we can use AI to control AI as long as we can slow it down 
 
 When Zvi says "for its type," I think he means a kind of gentle optimism that helps us imagine a way in which we might not all perish.  But how would we get there? How do we "set a cap" on a runaway train?
 
-While we may have hopes in one direction, we also have some hard evidence in the other direction. First, as know that an intelligence greater than our own is both immanent (if not already here) and a very bad situation based on simple logic: an intelligence greater than our own triggers the Gorilla Problem (Russell). We will not do well, and in fact likely won't survive with an intelligence greater than our own alongside us.
+While we may have hopes in one direction, we also have some hard evidence in the other direction. First, we know that an intelligence greater than our own is both immanent (if not already here) and a very bad situation based on simple logic: an intelligence greater than our own triggers the Gorilla Problem (Russell). We will not do well, and in fact likely won't survive with an intelligence greater than our own alongside us.
 
 The second problem is that while we have no idea about the probability (let alone the mechanism) of the optimistic scenario that Boaz Barak floats, we have a verifiable and quantifiable risk assessment (laid out in our book as well as other's work) of the likelihood of harm: something in the range of Russian Roulette. In other words, odds you do NOT want to take with your own life and everyone else's.
 
