@@ -14,6 +14,12 @@ A new paper from Preston, Murray, and Ginns proposes a governance mechanism that
 
 > We propose a new type of governance structure. Drawing on the principles used in fields that already govern dangerous work, such as defence in depth and independence and diversity of oversight, it is designed to meet the constraints imposed by RSI. We test each principle against the seven challenges RSI creates, keeping the principles that transfer directly and adapting those that do not. From these we derive 13 requirements that an RSI governance system must satisfy. Finally, we build a suggested structure using 17 named elements (Figure 1).
 
+The motivation for such an initiative is straightforward: humans may quickly be outpaced by the systems they are building and when that happens be unable to control them. As the authors point out, 
+
+> Governance in safety-critical industries such as aviation, nuclear power and financial services assumes that the actor being governed works at a pace and complexity people can follow, can be identified and held to account, and can be checked by someone who understands the work but does not share its interests or its blind spots. Under recursive self-improvement (RSI), none of these conditions hold. The actor (an AI system) works at machine speed; it cannot be held to account; the only checker capable of following it may be a model of the same lineage and with similar propensities; and it may be misaligned or resist correction in ways that are undetectable. RSI therefore poses novel challenges for governance. **The question this paper addresses is how a frontier developer can retain oversight of, and accountability for, work it can no longer follow step by step.**
+
+One hopes that this approach is feasible and, even more importantly, that we slow down/stop long enough to implement it or something like it. It is ridiculous to "Race to the Cliff" when it would be so easy to just stop and think for a minute.
+
 Preston, Lydia, Malcolm Murray, and James Ginns. 2026. “When AI Checks AI.” *Centre for Long-Term Resilience*, December 2. https://www.longtermresilience.org/rsigovernance/.
 
 ## Sovereign Agents (Hayum 2026)
