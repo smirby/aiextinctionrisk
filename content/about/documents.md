@@ -8,6 +8,14 @@ We have collected key documents relating to AI Risk and provide them here with l
 
 # Recent items
 
+## Governing RSI-powered AI (Preston et al. 2026)
+
+A new paper from Preston, Murray, and Ginns proposes a governance mechanism that could be deployed once RSI-enabled AI is among us. With a dedicated "[explainer](https://rsi-governance.safer-ai.org/)" site and a downloadable [PDF](https://www.longtermresilience.org/wp-content/uploads/2026/12/When-AI-Checks-AI-Report-1.pdf), the authors tackle an issue that may be coming sooner than we know.
+
+> We propose a new type of governance structure. Drawing on the principles used in fields that already govern dangerous work, such as defence in depth and independence and diversity of oversight, it is designed to meet the constraints imposed by RSI. We test each principle against the seven challenges RSI creates, keeping the principles that transfer directly and adapting those that do not. From these we derive 13 requirements that an RSI governance system must satisfy. Finally, we build a suggested structure using 17 named elements (Figure 1).
+
+Preston, Lydia, Malcolm Murray, and James Ginns. 2026. “When AI Checks AI.” *Centre for Long-Term Resilience*, December 2. https://www.longtermresilience.org/rsigovernance/.
+
 ## Sovereign Agents (Hayum 2026)
 
 In a follow-up to the Hugging Face (and other) incidents of the summer of 2026, Ben Hayum at the Center for a New American Security enumerates a distinction between human controlled and sovereign agents and then describes how the latter could lead to a loss of control.
