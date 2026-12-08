@@ -26,6 +26,10 @@ As an example of interesting things churned up, we find this list, from Pinker, 
 > - **Screening of DNA-synthesis orders** and other chokepoints on the path to biological weapons.
 > - **Mature institutional cultures in the companies.** In their analysis of the Hugging Face and other loss-of-control incidents, Kapoor and Narayanan [noted that](https://www.normaltech.ai/p/the-ai-as-normal-technology-view?ref=quillette.com) AI companies are still functioning like startups, moving fast and breaking things, and that instead, “individual teams should not be able to run potentially dangerous experiments without oversight from legal, security, and other teams.”
 
-An "air-gap" is a term borrowed from cybersecurity practice and refers to keeping systems physically disconnected rather than relying on some sort of software barrier, like a sandbox or container. Breaches of an air-gapped system are possible, and form the basis for some interesting discussions online and in the research literature (see https://arxiv.org/abs/2409.04190 for a summary). 
+An "air-gap" is a term borrowed from cybersecurity practice and refers to keeping systems physically disconnected rather than relying on some sort of software barrier, like a sandbox or container. Bostrom deals with this in his chapter (9) on the control problem, where he calls it "boxing" (pp. 158-160). 
+
+Breaches of an air-gapped system are possible, and form the basis for some interesting discussions online and in the research literature (see https://arxiv.org/abs/2409.04190 for a summary). 
 
 Pinker's list is a good one and hopefully one that most AI companies - and all of those who are charged with securing our data and communication - are taking into account.
+
+Bostrom, Nick. 2014. *Superintelligence: Paths, Dangers, Strategies*. Oxford University Press.
