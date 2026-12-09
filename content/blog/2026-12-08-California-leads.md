@@ -21,11 +21,17 @@ Who knows what this will bring, if it will be sufficient or in time, but it is a
 
 [As additional commentary and analysis arrives, I will update this post -rks]
 
+Additional analysis:
+
+- Elfand et al (2026) at the the AI Futures Project
+
 -----
 
 “AB 1- INTRODUCED.” 2026. https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB1.
 
 “SB 27- INTRODUCED.” 2026. https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27.
+
+Lifland, Eli. 2026. “Analyzing SB 27: Keeping Human Control of AI Act.” December 9. https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control.
 
 Mowshowitz, Zvi. 2026. “RTFB: California Bills AB 1 and SB 27.” Substack newsletter. *Don’t Worry About the Vase*, December 8. https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb.
 
