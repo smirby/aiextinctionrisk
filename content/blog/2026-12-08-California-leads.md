@@ -32,6 +32,7 @@ Additional analysis:
 - How was California able to craft Bills like this? They commissioned a very detailed [AI Safety Report](https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf), that's how. It helps to know what is going on, what is known and what is not known, as a basis for forming policy. You can read Harjas Sandhu's [cogent analysis](https://harjasaithoughts.substack.com/p/draft-review-californias-2026-ai) of the report.
 - Zvi Mowshowitz adds to his analysis of the Bills in his Dec 9 post ("[Exploring Perplexity](https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace)"), putting them into a broader context and providing examples and commentary on the responses from OpenAI, Anthropic, and others.
 - Lifland et al. (2026) at the the AI Futures Project [[Link](https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control)] This is a VERY detailed and technical analysis. Well beyond my capacity to assess. For now, I think I will try to take comfort from the fact that Soares is "heartened" and Mowshowitz is "happy". Let's hope things work out.
+- Citing the AI Futures Project's coverage, Mitchell Howe (2026) of the AI StopWatch project declares that he is "hopeful" about the two California Bills. https://aistop.watch/p/narrow-window
 - None of this should preclude the Government of Canada taking swift and decisive action to pause/stop AI development until we have similar (or better) legislation here. The work is not complete. As we have argued, [risk assessments](https://treacheroustech.ca/blog/2026-12-03-risk-assessment/) are required right away. And an [AI Safety Law](https://treacheroustech.ca/blog/2026-11-23-ai-takeover-risk/) for Canada is desperately needed.
 
 -----
@@ -43,6 +44,8 @@ Additional analysis:
 “SB 27- INTRODUCED.” 2026. https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27.
 
 California Government Operations Agency. 2026. “AI Safety in 2026 and Beyond.” Government of California, November. https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf.
+
+Howe, Mitchell. 2026. “Narrow Window.” December 9. https://aistop.watch/p/narrow-window.
 
 Lifland, Eli, Brendan Halstead, Zach Stein-Perlman, and Alek Westover. 2026. “Analyzing SB 27: Keeping Human Control of AI Act.” AI Futures Project, December 9. https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control.
 
