@@ -4,6 +4,14 @@ title: "News"
 
 Sometimes items come up that we want to keep track of but they don't merit a separate [blog post](https://treacheroustech.ca/blog/) or entry in our "[key documents](https://treacheroustech.ca/about/documents/)" file. In that case, we post them here.
 
+## Stop AI Now - SAIN (Krueger)
+
+The latest initiative from David Krueger, at [Evitable](https://evitable.com), is called SAIN (get it?) or Stop AI Now.
+
+> **Stop AI Now.** Building more powerful AI currently poses unacceptable risks to humanity. The only way to reduce the risk to an acceptable level is to stop.
+
+You can read more at their web site: https://sain-plan.ai
+
 ## ASI is coming - Preparedness Matters (RAND)
 
 A series of studies is coming available from the RAND corporation which goes over seven strategies to ''manage the transition to artificial superintelligence (ASI)." Currently 4 studies are available, here: https://geopoliticsagi.substack.com/p/the-case-for-seven-artificial-superintelligence. This week they released the [Preparedness Scenario](https://geopoliticsagi.substack.com/p/the-preparedness-scenario-the-case). In their words, preparedness is essential if we are to ensure humans remain in control of their planet:
