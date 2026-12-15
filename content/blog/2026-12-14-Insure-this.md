@@ -19,6 +19,10 @@ But insurance is "just right:"
 
 > “What we need is a mechanism that enables us to strike a middle ground between these two extremes. Happily, such a mechanism already exists, and better yet, it is one of the most battle-tested institutions in American capitalism: insurance.” (Ball, 2026)
 
+Ball admits that insurance isn't everything:
+
+> Insurance is not the answer to every question in frontier AI governance. Catastrophic misuse by malicious actors, labor-market impact, concerns involving the future of democratic governance, and other risks remain salient and require different kinds of interventions, societywide, to mitigate. (Ball 2026)
+
 Dean Ball might be the most high profile person to propose insurance as a solution (or part of the solution), but he isn't the only one. Numerous others have made similar claims in recent months. Some of these include Ina Fried (2026), reporting on others work; Michelle Kim (2026) in a review for the MIT Technology Review, the law firm PKF Antares (2026), and Gabriel Weil (2026) writing about punitive damages and Yair Halbeerstadt  (2026) pushing for no-fault insurance for AI companies.
 
 
