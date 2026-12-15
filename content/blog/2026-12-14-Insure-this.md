@@ -31,6 +31,8 @@ Ball, Dean W. 2026. “Is Insurance the Answer?” December 14. https://www.hype
 
 Fried, Ina. 2026. “Liability for AI Companies Could Help Rein in Unsafe AI.” Axios, August 13. https://www.axios.com/2026/08/13/liability-ai-courts-agents-openai-anthropic-meta.
 
+Halberstadt, Yair. 2026. “We should push for no-fault liability for actions taken by AI.” LessWrong, July 22. https://www.lesswrong.com/posts/Kj3YpqzhFySCjYcWi/we-should-push-for-no-fault-liability-for-actions-taken-by.
+
 Kim, Michelle. 2026. “Who’s Liable When AI Agents Go Rogue?” MIT Technology Review, September 28. https://www.technologyreview.com/2026/09/28/1145197/whos-liable-when-ai-agents-go-rogue/.
 
 PKF Antares. 2026. “AI Governance Risks in Captive Insurance Decision-Making.” June 5. https://www.pkfantares.com/insights/artifical-intelligence/ai-prompt-bias-captive-insurance/.
@@ -38,7 +40,5 @@ PKF Antares. 2026. “AI Governance Risks in Captive Insurance Decision-Making.�
 Qu, Wenjie, Xuandong Zhao, Jiaheng Zhang, and Dawn Song. 2026. “Self-Sovereign Agent.” Preprint, March. https://self-sovereign-agent.github.io/paper.pdf.
 
 Weil, Gabriel. 2024. “Closing the AI Accountability Gap: Strict Liability and Punitive Damages for Advanced Artificial Intelligence.” SSRN Scholarly Paper No. 4694006. Social Science Research Network, January 13. https://doi.org/10.2139/ssrn.4694006.
-
-Halberstadt, Yair. 2026. “We should push for no-fault liability for actions taken by AI.” LessWrong, July 22. https://www.lesswrong.com/posts/Kj3YpqzhFySCjYcWi/we-should-push-for-no-fault-liability-for-actions-taken-by.
 
 </div>
