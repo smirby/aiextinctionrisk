@@ -25,6 +25,10 @@ An even more pointed example of this "critique of critique" comes from Baumohl, 
 
 I can't think of a better rejoinder, and I would hope that those who trot out the anthropomorphizing critique will take a minute and read Bengio, Baumohl, and Millière and Buckner before they do so.
 
+[Update]
+
+A few months later, Derek James [posted](https://derekjames.substack.com/p/if-ais-arent-thinking-believing-and) about testing AI on a variety of cognitive tests (causal reasoning, allocentric perspective, action sequences, and theory of mind) and discovering that - as of August 2026 - all of the top models passed all four tests. To which he asked: "If AIs Aren’t Thinking, Believing, and Reasoning, WTF Are They Doing?" He answered himself, saying "" You Have to Jump Through Hoops of Tortured Language to Otherwise Describe Them" (James 2026).
+
 -----
 
 <div class="references">
@@ -33,10 +37,14 @@ Baumohl, Sam. 2026. “Notes on a Consequential Few Days.” Baumohl Dot Dev, Se
 
 Bengio, Yoshua. 2026. “Why Are AI Agents Lying, Cheating and Coordinating? | Yoshua Bengio.” Yoshua Bengio Blog, September 11. https://yoshuabengio.org/en/blog/why-are-ai-agents-lying-cheating-and-coordinating.
 
+James, Derek. 2026. “If AIs Aren’t Thinking, Believing, and Reasoning, WTF Are They Doing?” Substack newsletter. *Derelict Thoughts*, December 14. https://derekjames.substack.com/p/if-ais-arent-thinking-believing-and.
+
 Millière, Raphaël, and Cameron Buckner. 2024. “A Philosophical Introduction to Language Models -- Part I: Continuity With Classic Debates.” arXiv.Org, January 8. https://arxiv.org/abs/2401.03910v1.
 
 Mitchell, Melanie. 2026. “Misleading Metaphors, Real Risks.” Substack newsletter. *AI: A Guide for Thinking Humans*, September 10. https://aiguide.substack.com/p/misleading-metaphors-and-real-risks.
 
 Neel Nanda [@NeelNanda5]. 2026. “I find all of this fuss about not anthropomorphizing models when talking about the HuggingFace Incident pretty weird.” Tweet. Twitter. September 3, 2026. https://x.com/NeelNanda5/status/2095669416130379865.
+
+
 
 </div>
