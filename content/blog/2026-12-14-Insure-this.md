@@ -25,6 +25,8 @@ Ball admits that insurance isn't everything:
 
 Dean Ball might be the most high profile person to propose insurance as a solution (or part of the solution), but he isn't the only one. Numerous others have made similar claims in recent months. Some of these include Ina Fried (2026), reporting on others work; Michelle Kim (2026) in a review for the MIT Technology Review, the law firm PKF Antares (2026), and Gabriel Weil (2026) writing about punitive damages and Yair Halbeerstadt  (2026) pushing for no-fault insurance for AI companies.
 
+[Update] Four US States are suing over the dangerous goods that AI models have become (Domínguez 2026; Gerken and Josephs 2026).
+
 
 
 -----
@@ -33,7 +35,11 @@ Dean Ball might be the most high profile person to propose insurance as a soluti
 
 Ball, Dean W. 2026. “Is Insurance the Answer?” December 14. https://www.hyperdimensional.co/p/is-insurance-the-answer.
 
+Domínguez, Alba Asenjo. 2026. “Four States Sue US and Chinese AI Giants in Demand for Safety Oversight.” US News. *The Guardian*, December 16. https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety.
+
 Fried, Ina. 2026. “Liability for AI Companies Could Help Rein in Unsafe AI.” Axios, August 13. https://www.axios.com/2026/08/13/liability-ai-courts-agents-openai-anthropic-meta.
+
+Gerken, Tom, and Jonathan Josephs. 2026. *US States Sue OpenAI, Anthropic and Google to Stop “ultrahazardous” AI*. December 16. https://www.bbc.com/news/articles/c3pw4glkp202o.
 
 Halberstadt, Yair. 2026. “We should push for no-fault liability for actions taken by AI.” LessWrong, July 22. https://www.lesswrong.com/posts/Kj3YpqzhFySCjYcWi/we-should-push-for-no-fault-liability-for-actions-taken-by.
 

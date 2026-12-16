@@ -32,3 +32,4 @@ The rest of us have our own Great Expectations for our species, our selves, our 
 Beck, Ulrich. 1992. *Risk Society: Towards a New Modernity*. Theory, Culture & Society. Sage Publications.
 
 Howe, Mitchell. 2026. “Months, Possibly Weeks.” December 16. https://aistop.watch/p/months-possibly-weeks.
+
