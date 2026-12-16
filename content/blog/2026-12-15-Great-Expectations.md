@@ -15,6 +15,14 @@ Imagine your chagrin, then, when you learn that a new group of technology creato
 
 Those are Great Expectations. 
 
+Think I am kidding? Nope. Here is a recent sample, quoting presidents and prime ministers at the G20 meeting:
+
+>  Alexander Stubb (Finland) said he foresees “an AI catastrophe in one form or another” within six months. “We just don’t know what it’s going to be.”
+>
+> In separate remarks at the summit, Andy Burnham (UK) said, “It is clear we are potentially months, possibly weeks, away from quite a dangerous incident.”
+>
+> For good measure, German Chancellor Friedrich Merz gave no timeline, but told leaders to “not underestimate the risks of artificial intelligence. [...] If we don’t regulate this properly, the situation could completely spiral out of control.” (Howe 2026)
+
 What are we doing? Why are we doing it? We hear vague promises like "cure cancer" (with no solid evidence provided) alongside these dreadful possibilities but no way to judge how that could in any way counter the potential harms. It is time to stop. Right now. All further AI development. It is too risky. 
 
 The rest of us have our own Great Expectations for our species, our selves, our children and grandchildren. Let's not throw it all away.
@@ -22,3 +30,5 @@ The rest of us have our own Great Expectations for our species, our selves, our 
 -----
 
 Beck, Ulrich. 1992. *Risk Society: Towards a New Modernity*. Theory, Culture & Society. Sage Publications.
+
+Howe, Mitchell. 2026. “Months, Possibly Weeks.” December 16. https://aistop.watch/p/months-possibly-weeks.
